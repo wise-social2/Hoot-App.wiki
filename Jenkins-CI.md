@@ -24,3 +24,12 @@
 *    In the 'Name' Field type ANDROID_HOME
 *    In the 'Value' Field type your SDK pathway (Go to Android Studios > Tools > SDK Manager and copy Android SDK 
      Location pathway)
+
+Follow the rest of the steps at this link:
+https://medium.com/nonstopio/set-up-jen[https://medium.com/nonstopio/set-up-jenkins-for-android-continuous-integration-9ffcc70315da](https://medium.com/nonstopio/set-up-jenkins-for-android-continuous-integration-9ffcc70315da)kins-for-android-continuous-integration-9ffcc70315da
+
+## Dockerize
+https://hub.docker.com/r/jenkins/jenkins
+
+## Push to cloud
+https://docs.docker.com/machine/examples/aws/
