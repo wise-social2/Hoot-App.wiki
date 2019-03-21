@@ -5,15 +5,15 @@
 2) Once downloaded, attempt to open Jenkins. 
    You will see an access error message 
    To resolve: 
-             - Go to locked folder Jenkins/Home/secrets
-             - Right click, get info
-             - Click on bottom right padlock 
-             - Enter password to unlock
-             - Click on the '+' in the  bottom left corner 
-             - Add yourself as a read and write user apply and save
-             - Go to secrets folder > temporary password file copy the temporary password and put that into your 
-               Jenkins browser to get access
-             - install basic plugins
+*   Go to locked folder Jenkins/Home/secrets
+*   Right click, get info
+*   Click on bottom right padlock 
+*   Enter password to unlock
+*   Click on the '+' in the  bottom left corner 
+*   Add yourself as a read and write user apply and save
+*   Go to secrets folder > temporary password file copy the temporary password and put that into your 
+    Jenkins browser to get access
+*   Install basic plugins
              
 
 3) Configure Jenkins 
