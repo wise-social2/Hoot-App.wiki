@@ -18,7 +18,7 @@
 ```
              
 
-3. Configure Jenkins 
+4. Configure Jenkins 
 *    Go to Manage Jenkins > Configure System > Global Properties
 *    Tick environment variables
 *    In the Name Field type ANDROID_HOME
