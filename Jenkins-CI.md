@@ -19,7 +19,8 @@
              
 
 3. Configure Jenkins 
-   Manage Jenkins > Configure System > Global Properties
-   Tick environment variables
-   Name ANDROID_HOME
-   Value (Go to Android Studios > Tools > SDK Manager and copy Android SDK Location pathway)
+*    Go to Manage Jenkins > Configure System > Global Properties
+*    Tick environment variables
+*    In the Name Field type ANDROID_HOME
+*    In the Value Field type your SDK pathway (Go to Android Studios > Tools > SDK Manager and copy Android SDK 
+     Location pathway)
