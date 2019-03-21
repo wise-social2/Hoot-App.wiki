@@ -1,9 +1,9 @@
 ## Setting up Jenkins CI:
 
-1) Download Jenkins from official website (https://jenkins.io/)
+1.  Download Jenkins from official website (https://jenkins.io/)
 
-2) Once downloaded, attempt to open Jenkins. 
-   You will see an access error message 
+2.  Once downloaded, attempt to open Jenkins. 
+3.  You will see an access error message 
 ```
    To resolve: 
 *   Go to locked folder Jenkins/Home/secrets
@@ -18,7 +18,7 @@
 ```
              
 
-3) Configure Jenkins 
+3. Configure Jenkins 
    Manage Jenkins > Configure System > Global Properties
    Tick environment variables
    Name ANDROID_HOME
