@@ -28,6 +28,24 @@
 Follow the rest of the steps at this link:
 https://medium.com/nonstopio/set-up-jen[https://medium.com/nonstopio/set-up-jenkins-for-android-continuous-integration-9ffcc70315da](https://medium.com/nonstopio/set-up-jenkins-for-android-continuous-integration-9ffcc70315da)kins-for-android-continuous-integration-9ffcc70315da
 
+If builds are failing due to this error:
+
+```
+Error: Could not find or load main class org.gradle.wrapper.GradleWrapperMain
+Caused by: java.lang.ClassNotFoundException: org.gradle.wrapper.GradleWrapperMain
+Build step 'Invoke Gradle script' changed build result to FAILURE
+Build step 'Invoke Gradle script' marked build as failure
+Archiving artifacts
+```
+
+run:
+
+```
+brew install gradle
+
+```
+gradle wrapper
+```
 ## Dockerize
 https://hub.docker.com/r/jenkins/jenkins
 
