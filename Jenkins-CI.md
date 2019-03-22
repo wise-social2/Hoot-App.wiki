@@ -3,10 +3,9 @@
 1.  Download Jenkins from official website (https://jenkins.io/)
 
 2.  Once downloaded, attempt to open Jenkins. 
-3.  You will see an access error message.To resolve: 
+3.  You will see an access error message. To resolve: 
 
 ```
-   
 *   Go to locked folder Jenkins/Home/secrets
 *   Right click, get info
 *   Click on bottom right padlock 
@@ -30,7 +29,7 @@
 Follow the rest of the steps at this link:
 https://medium.com/nonstopio/set-up-jen[https://medium.com/nonstopio/set-up-jenkins-for-android-continuous-integration-9ffcc70315da](https://medium.com/nonstopio/set-up-jenkins-for-android-continuous-integration-9ffcc70315da)kins-for-android-continuous-integration-9ffcc70315da
 
-##If builds are failing due to this error:
+## If builds are failing due to this error:
 
 ```
 Error: Could not find or load main class org.gradle.wrapper.GradleWrapperMain
