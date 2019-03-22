@@ -5,6 +5,7 @@
 2.  Once downloaded, attempt to open Jenkins. 
 3.  You will see an access error message 
 
+```
    To resolve: 
 *   Go to locked folder Jenkins/Home/secrets
 *   Right click, get info
@@ -15,6 +16,7 @@
 *   Go to secrets folder > temporary password file copy the temporary password and put that into your 
     Jenkins browser to get access
 *   Install basic plugins
+```
 
              
 
@@ -42,7 +44,7 @@ run:
 
 ```
 brew install gradle
-
+```
 ```
 gradle wrapper
 ```
