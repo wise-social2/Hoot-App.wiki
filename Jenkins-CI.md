@@ -4,9 +4,10 @@
 
 2.  Once downloaded, attempt to open Jenkins. 
 3.  You will see an access error message 
+    To resolve: 
 
 ```
-   To resolve: 
+   
 *   Go to locked folder Jenkins/Home/secrets
 *   Right click, get info
 *   Click on bottom right padlock 
