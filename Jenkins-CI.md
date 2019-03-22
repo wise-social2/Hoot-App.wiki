@@ -3,8 +3,7 @@
 1.  Download Jenkins from official website (https://jenkins.io/)
 
 2.  Once downloaded, attempt to open Jenkins. 
-3.  You will see an access error message 
-    To resolve: 
+3.  You will see an access error message.To resolve: 
 
 ```
    
